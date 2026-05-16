@@ -1,16 +1,14 @@
 
-import AddTodo from "./components/AddTodo"
-import TodoList from "./components/TodoList"
+import AddTodo from "./features/todos/AddTodo"
+import TodoList from "./features/todos/TodoList"
 
 function App() {
   return (
-    <div className="flex flex-col justify-center items-center bg-white min-h-screen p-6">
-      {/* Form centered */}
+    <div className="flex flex-col justify-center items-center min-h-screen bg-slate-950 p-6">
       <div className="w-full max-w-xl">
         <AddTodo />
       </div>
 
-      {/* Todo list centered, wide & flexible */}
       <div className="w-full max-w-2xl mt-8">
         <TodoList />
       </div>
